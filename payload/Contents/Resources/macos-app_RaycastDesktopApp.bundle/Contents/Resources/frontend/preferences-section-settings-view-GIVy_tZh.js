@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="affc32b4-7fc0-5fe7-ade1-556f393e8a49")}catch(e){}}();
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{Ct as t,Gp as n,Im as r,bc as i,jt as a,qt as o,uf as s}from"./settings-window-CG54MNqc.js";import{t as c}from"./extension-dynamic-commands-yhbUu9uD.js";import{r as l}from"./preferences-settings-shared-ClPYVXPz.js";var u=e(r(),1),d=i();function f(){let{section:e=``}=t(),{data:r}=o(s.id),i=u.useCallback(t=>l(t)===e,[e]);return(0,d.jsx)(a,{enabled:r.enabled,extensionIntro:{title:e,description:`管理 ${e} 命令。`,icon:n.standard.systemSettings.windows},children:(0,d.jsx)(c,{extensionId:s.id,commandId:s.dynamicCommands.preference.id,filter:i})})}f.displayName=`PreferencesSectionSettingsView`;export{f as PreferencesSectionSettingsView};
+//# sourceMappingURL=preferences-section-settings-view-GIVy_tZh.js.map
+//# debugId=affc32b4-7fc0-5fe7-ade1-556f393e8a49

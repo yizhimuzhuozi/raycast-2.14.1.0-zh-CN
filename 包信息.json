@@ -1,0 +1,12 @@
+{
+  "version": "2.14.1.0",
+  "architecture": "arm64",
+  "portedFrom": "2.11.1.0",
+  "resourceFiles": 116,
+  "frontendStaticReplacements": 13958,
+  "frontendRuntimeHooks": 47,
+  "backendStaticReplacements": 1000,
+  "apiRuntimeHooks": 3,
+  "storePlugins": 100,
+  "nativeExecutableUnchanged": true
+}

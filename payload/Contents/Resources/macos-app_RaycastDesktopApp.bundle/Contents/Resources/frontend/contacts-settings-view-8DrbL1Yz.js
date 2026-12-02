@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="ebd72cb1-decd-5d85-83d4-8a36ea67695a")}catch(e){}}();
+import{Ft as e,Hf as t,Lt as n,Rt as r,Uf as i,Ut as a,bc as o,bo as s,dr as c,kt as l,qt as u,ss as d,yo as f}from"./settings-window-CG54MNqc.js";import{t as p}from"./extension-static-commands-J6iX7ro2.js";var m=o(),h=l(t.sortOrder.data);function g(){let{data:t,update:o}=u(i.id);return(0,m.jsxs)(e,{extensionId:i.id,children:[(0,m.jsx)(r,{children:(0,m.jsx)(n,{left:(0,m.jsx)(a,{...d(f.rows.sortOrder,s.sortOrder)}),right:(0,m.jsx)(c,{id:s.sortOrder,"aria-labelledby":`${s.sortOrder}-label`,options:h,value:t.preferences.sortOrder,onValueChange:async e=>{await o({preferences:{sortOrder:e}})},size:`small`,variant:`ghost`})})}),(0,m.jsx)(p,{extensionId:i.id,commandsTitle:"联系人"})]})}g.displayName=`ContactsSettingsView`;export{g as ContactsSettingsView};
+//# sourceMappingURL=contacts-settings-view-8DrbL1Yz.js.map
+//# debugId=ebd72cb1-decd-5d85-83d4-8a36ea67695a
